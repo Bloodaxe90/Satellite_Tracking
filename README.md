@@ -1,5 +1,7 @@
 <h1 align="center">Satellite Tracking</h1>
 
+> **Hand-coded:** I built this project without any AI-generated code. One spectral analysis function is adapted from Stack Overflow, as noted in the source.
+
 <h2>Description:</h2>
 <p>
 This repository holds the foundational code for a satellite tracking and beam stabilization system as part of the work on the paper <strong>"Energy Efficient Optical Tracking for Space Quantum Communication."</strong>
